@@ -1,0 +1,21 @@
+.dart_tool/
+build/
+.flutter-plugins*
+android/app/google-services.json
+lib/firebase_options.dart
+functions/node_modules/
+functions/lib/
+.env
+
+# Built APKs for sharing
+/dist/
+
+# Local and personal config (never commit)
+.firebaserc
+.idea/
+*.iml
+.DS_Store
+android/local.properties
+**/*.keystore
+**/*.jks
+key.properties
